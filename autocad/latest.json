@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "product": "LOFIHOME.AutoCAD",
-  "version": "1.0.7",
-  "notes": "Bố cục thư viện, vùng xem trước và bảng thông số theo giao diện LOFIHOME trong SketchUp.",
+  "version": "1.0.8",
+  "notes": "Chọn mẫu DXF ngoài, lưu mẫu riêng và chỉnh kích thước, bù nét, viền, cụm họa tiết theo tiện ích DXF 1.9.2.",
   "files": [
     {
       "path": "LOFIHOME.AutoCAD.exe",
       "size": 118272,
-      "sha256": "89171c4477e7bfcc05fede84b13757c9f8ff8e6c2b97d15c609c97f3418f51c1",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.7/files/LOFIHOME.AutoCAD.exe"
+      "sha256": "a3109ef509d56df3963f442a673d2a2e4fee889e2da662bfb45a1af6483709f3",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/LOFIHOME.AutoCAD.exe"
     },
     {
       "path": "LOFIHOME.AutoCAD.exe.config",
@@ -34,8 +34,8 @@
     {
       "path": "autocad_version.json",
       "size": 253,
-      "sha256": "05bcbd22d625d1a95a59ce5404b456fab8a5842cc76056705f2b458f7bf0a85e",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.7/files/autocad_version.json"
+      "sha256": "b0127b82d4f27a90fc3625fac93ce177119fdc65877573b337a84d4c89bb2e60",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/autocad_version.json"
     },
     {
       "path": "cnc_source_198/SOURCE_NOTICE.txt",
@@ -9403,8 +9403,8 @@
     {
       "path": "html/cnc/autocad_updates.js",
       "size": 1304,
-      "sha256": "37fbb241bf372f05c3607a5c4c49b50552a5a53464feb2bc9567e6820f998622",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.7/files/html/cnc/autocad_updates.js"
+      "sha256": "9fde5b80bdac13c71135ebd6a488fb1a2d64293522c7c80bebba12ef9882f6e5",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/autocad_updates.js"
     },
     {
       "path": "html/cnc/b91_sample_preset.js",
@@ -9455,9 +9455,9 @@
     },
     {
       "path": "html/cnc/index.html",
-      "size": 7933,
-      "sha256": "fe361e017f3868171ebcd0264fdc5a0fbe73b969957391f0ed285ff44dd11293",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.7/files/html/cnc/index.html"
+      "size": 8257,
+      "sha256": "ea4b19c0c8e0cf4d0da199e386e57b66c434f7bb2a748ba92fd5d5602f74c7ff",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/index.html"
     },
     {
       "path": "html/cnc/insert_ring.js",
@@ -9497,8 +9497,9 @@
     },
     {
       "path": "html/cnc/panel_geometry.js",
-      "size": 85697,
-      "sha256": "248cecf0fb8487b141ef5119f5c0ef20363035814be5d0c9749778caf835d687"
+      "size": 87006,
+      "sha256": "3ff25de37aea2b7aa53e5b5cbdee9016cec2e50bc63323b85d7ba5e1f3febe23",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_geometry.js"
     },
     {
       "path": "html/cnc/panel_region_batch.js",
@@ -9508,8 +9509,9 @@
     },
     {
       "path": "html/cnc/panel_regions.js",
-      "size": 15384,
-      "sha256": "5cea0900bb562def57e1f8023c91cb7d028358f82daf1fb183ec4c84216c951b"
+      "size": 15501,
+      "sha256": "c7437374bbd41ed04227d6ca9c86c5d69a42a39c83cec7b376324140a25cf60d",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_regions.js"
     },
     {
       "path": "html/cnc/panel_smoothing.js",
@@ -9523,9 +9525,9 @@
     },
     {
       "path": "html/cnc/panel_ui.js",
-      "size": 158416,
-      "sha256": "607b72a93295411d164c4a23aaf2af9d262a46f4c98c4bc4b8c95e183fa19a81",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.4/files/html/cnc/panel_ui.js"
+      "size": 164461,
+      "sha256": "76ec84f01cfbc08f7add3aac24d96dfc15f8bca3c175d076c4a9ba7bb620e01a",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_ui.js"
     },
     {
       "path": "html/cnc/panel_viewport.css",
@@ -9550,8 +9552,9 @@
     },
     {
       "path": "html/cnc/source_library.js",
-      "size": 28776,
-      "sha256": "15b297ad04c94ce847c2e008cd35b8fd496dad5b50524e3bf9b3e6c2bf16e623"
+      "size": 29519,
+      "sha256": "709a0c11582e2f7f49c20ef2fb84b3d2ec10a4cf95cae2afbc53f0d8b519881e",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/source_library.js"
     },
     {
       "path": "html/cnc/source_menu_defaults.js",
@@ -12987,8 +12990,9 @@
     },
     {
       "path": "html/geometry_jobs.js",
-      "size": 5043,
-      "sha256": "253a1e892d09a33dc198b291526aa97e5394e96ecfc9e2a2d76c5c7657a91758"
+      "size": 5205,
+      "sha256": "1addef10097d8feb5c42a5d44bd26ec3267bee94c4a1b5d6c37e418337a586bd",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/geometry_jobs.js"
     },
     {
       "path": "html/line_cleanup_geometry.js",
@@ -16644,11 +16648,53 @@
       "path": "x86/WebView2Loader.dll",
       "size": 155528,
       "sha256": "1d348d3c0a5cb0d985389b68a0fd9bf966c2aed65f5e44bbc0233739b7a57f9e"
+    },
+    {
+      "path": "html/cnc/external_dxf/free_layout.js",
+      "size": 18416,
+      "sha256": "23673c992c896888c2441c5d4d641d9c22ee0f0aef55493b417a0b26894ac638",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/free_layout.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/host_webview.js",
+      "size": 10884,
+      "sha256": "3449c0593f2ff8cfdf428610158358116562564d467e06a646f8e6f37805e7ce",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/host_webview.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/layout.js",
+      "size": 17510,
+      "sha256": "2a08ec235add6e979f5d031ffbc23937f981ee65a509d9559aaaeb744a631fc6",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/layout.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/mesh.js",
+      "size": 1317,
+      "sha256": "e9a24ea50f195d33ed0dfc9ecf5a11d9b597ac510e7a744158f0599272ad65c5",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/mesh.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/parser.js",
+      "size": 12618,
+      "sha256": "7d32fd0c94e3b3d5eb42191a5be66e523c749489c76b72191ff933ed6d9c8024",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/parser.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/rim.js",
+      "size": 9495,
+      "sha256": "539751857cc318901d0221c02503562f00a288ea317209536fa8dca39d11b212",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/rim.js"
+    },
+    {
+      "path": "html/cnc/external_dxf/ui.js",
+      "size": 25056,
+      "sha256": "411e3bfbe301ed7a7e8d689a1716cbea57a6235d0a15b278ea691c7b7f9a1161",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/ui.js"
     }
   ],
   "payload": {
-    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.7/LOFIHOME_AutoCAD_payload.zip",
-    "size": 770153190,
-    "sha256": "79560a2e875b148fe954530199f7fae9c0dfd42bdf0d6e968b20cfb517038312"
+    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.8/LOFIHOME_AutoCAD_payload.zip",
+    "size": 770192396,
+    "sha256": "5fee37747ad2f561cd7611dfcf1f4cb383274380e427c43fb2c813fa48306143"
   }
 }
