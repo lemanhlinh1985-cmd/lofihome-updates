@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "product": "LOFIHOME.AutoCAD",
-  "version": "1.0.8",
-  "notes": "Chọn mẫu DXF ngoài, lưu mẫu riêng và chỉnh kích thước, bù nét, viền, cụm họa tiết theo tiện ích DXF 1.9.2.",
+  "version": "1.0.9",
+  "notes": "Diềm 027 có nét đều 19 mm và chỉnh được từ 12–25 mm. Độ dày tấm được chỉnh riêng.",
   "files": [
     {
       "path": "LOFIHOME.AutoCAD.exe",
       "size": 118272,
-      "sha256": "a3109ef509d56df3963f442a673d2a2e4fee889e2da662bfb45a1af6483709f3",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/LOFIHOME.AutoCAD.exe"
+      "sha256": "8884271dacf632643f8ebde8b2e997709d824e351d5f11df292e76e73f9268ec",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/LOFIHOME.AutoCAD.exe"
     },
     {
       "path": "LOFIHOME.AutoCAD.exe.config",
@@ -34,8 +34,8 @@
     {
       "path": "autocad_version.json",
       "size": 253,
-      "sha256": "b0127b82d4f27a90fc3625fac93ce177119fdc65877573b337a84d4c89bb2e60",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/autocad_version.json"
+      "sha256": "b06cc19813e13a649fa9438adaccd4e9688601cc6dbac1c72916f7baa954c081",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/autocad_version.json"
     },
     {
       "path": "cnc_source_198/SOURCE_NOTICE.txt",
@@ -56,9 +56,9 @@
     },
     {
       "path": "cnc_source_198/catalog.json",
-      "size": 156889,
-      "sha256": "ccec0f7dda63474815d5a41d071bdff59986f15a02bc962554490d94639ecfcd",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.5/files/cnc_source_198/catalog.json"
+      "size": 156888,
+      "sha256": "94e9267ff9cec6b6387fdbd99aeb55ce29e8f1258e062619a2526951bff252e9",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/catalog.json"
     },
     {
       "path": "cnc_source_198/cutout_patterns/duc_001.json",
@@ -577,13 +577,15 @@
     },
     {
       "path": "cnc_source_198/inserts/diem_027.json",
-      "size": 46498,
-      "sha256": "bc7d1535f76134427208983905b607e63d45b0294a91a75885030e015b7550ec"
+      "size": 8684,
+      "sha256": "cae9bea402fd2d0b214f858288bff1f0876709c4cf8ceced1c61277031e22897",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/inserts/diem_027.json"
     },
     {
       "path": "cnc_source_198/inserts/diem_027.png",
-      "size": 3260,
-      "sha256": "741938d195ae674d5f25a17fc92e9ba9713b756e46133599821a29c7506a13e7"
+      "size": 15330,
+      "sha256": "6e30bae2187c34700399dca8d92e4f39e297db1ca748786849eca18b9b133c5b",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/inserts/diem_027.png"
     },
     {
       "path": "cnc_source_198/inserts/diem_028.json",
@@ -1997,8 +1999,9 @@
     },
     {
       "path": "cnc_source_198/models_su2020/inserts__diem_027.skp",
-      "size": 120160,
-      "sha256": "0a18b11381b97847423ad974bc772e8445fdea3e59fcf449e1553358b9da0242"
+      "size": 59193,
+      "sha256": "7e8becd9edd84aa5cbe69de28007fc9738230dacbb0a8ebd221219094d62f09c",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/models_su2020/inserts__diem_027.skp"
     },
     {
       "path": "cnc_source_198/models_su2020/inserts__diem_028.skp",
@@ -5628,13 +5631,15 @@
     },
     {
       "path": "cnc_source_198/prepared/inserts__diem_027.json",
-      "size": 7705,
-      "sha256": "e96a4c451c21489c997393bf3fdad244ab2de9a1a22cb1668ea4c4a682bda52d"
+      "size": 4351,
+      "sha256": "4c4a616989ee5f9279d9f9fd49aba4f28ff6623bc1d24db075e878425c6d162b",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/prepared/inserts__diem_027.json"
     },
     {
       "path": "cnc_source_198/prepared/inserts__diem_027.svg",
-      "size": 6863,
-      "sha256": "79dd842867b5c4df98841f83ed9ab4b21f7159c674bf0eccadbe172a409a4556"
+      "size": 6316,
+      "sha256": "ecb57afd8a13492df68ae3b2045e34cfe35b0e1357f8d5db825df20fd64f5bbc",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/prepared/inserts__diem_027.svg"
     },
     {
       "path": "cnc_source_198/prepared/inserts__diem_028.json",
@@ -8330,8 +8335,8 @@
     {
       "path": "cnc_source_198/shared_library.json",
       "size": 63813,
-      "sha256": "a70653ed6af1a18e4860c88a03478af1a2bc3a512e61a38e9431a664081e3d91",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.5/files/cnc_source_198/shared_library.json"
+      "sha256": "ccb25a7a589a2e2e43319194d137a7069b51ffd9b98753478047972724622f73",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/cnc_source_198/shared_library.json"
     },
     {
       "path": "cnc_source_198/special/khung_hai_vung.svg",
@@ -9403,8 +9408,8 @@
     {
       "path": "html/cnc/autocad_updates.js",
       "size": 1304,
-      "sha256": "9fde5b80bdac13c71135ebd6a488fb1a2d64293522c7c80bebba12ef9882f6e5",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/autocad_updates.js"
+      "sha256": "3315248f14dd6e9a8e9922325e7e9fb4e93cddd3db5a2411898db945d49629fe",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/autocad_updates.js"
     },
     {
       "path": "html/cnc/b91_sample_preset.js",
@@ -9430,8 +9435,9 @@
     },
     {
       "path": "html/cnc/corel_adapter.js",
-      "size": 10651,
-      "sha256": "24cab2281cbefacc571d1d9bb5298974137d9de595e5a08cdbf20882aac9a7b6"
+      "size": 10988,
+      "sha256": "a75651e4756863aa1d20a5bcae1453317d9b53b73120cd9aa5f95281380f9602",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/corel_adapter.js"
     },
     {
       "path": "html/cnc/frame_board_geometry.js",
@@ -9455,9 +9461,9 @@
     },
     {
       "path": "html/cnc/index.html",
-      "size": 8257,
-      "sha256": "ea4b19c0c8e0cf4d0da199e386e57b66c434f7bb2a748ba92fd5d5602f74c7ff",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/index.html"
+      "size": 8300,
+      "sha256": "70984207746425ed88402f50fcc2d4735a405e1247d882c83b9eea8ed4cb3c30",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/index.html"
     },
     {
       "path": "html/cnc/insert_ring.js",
@@ -9541,9 +9547,9 @@
     },
     {
       "path": "html/cnc/source_catalog.js",
-      "size": 156920,
-      "sha256": "dee55f8b8a2c6c0b031f1f4adee41261650a887763e53bbbf6447cdac8a57f4d",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.5/files/html/cnc/source_catalog.js"
+      "size": 156919,
+      "sha256": "8daaee75f529259eacc596255b2c6c7c3685fd8f3ea0688202a5c64c8fe13c64",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/source_catalog.js"
     },
     {
       "path": "html/cnc/source_library.css",
@@ -9552,9 +9558,9 @@
     },
     {
       "path": "html/cnc/source_library.js",
-      "size": 29519,
-      "sha256": "709a0c11582e2f7f49c20ef2fb84b3d2ec10a4cf95cae2afbc53f0d8b519881e",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/source_library.js"
+      "size": 31189,
+      "sha256": "22b2e6c019ed1fb361f500aa5d019e13974e5ea1e2b2b98ffd6874bff746d942",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/source_library.js"
     },
     {
       "path": "html/cnc/source_menu_defaults.js",
@@ -9830,8 +9836,9 @@
     },
     {
       "path": "html/cnc/source_shapes/inserts__diem_027.js",
-      "size": 7730,
-      "sha256": "a4a86323d3ecf71a7bc8a8f32920f29eb333947cb59fba892667fed73183d19f"
+      "size": 4441,
+      "sha256": "653f12f6281be9777735e5e83f75d4b9a70136299ac64ba390ce348e89cd9784",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/source_shapes/inserts__diem_027.js"
     },
     {
       "path": "html/cnc/source_shapes/inserts__diem_028.js",
@@ -16690,11 +16697,17 @@
       "size": 25056,
       "sha256": "411e3bfbe301ed7a7e8d689a1716cbea57a6235d0a15b278ea691c7b7f9a1161",
       "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/external_dxf/ui.js"
+    },
+    {
+      "path": "html/cnc/diem027_geometry.js",
+      "size": 5735,
+      "sha256": "e9b5d162946ff1eb9e402a8e7937524bb5a492a23f30a3e8c3c86c4a26498897",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.9/files/html/cnc/diem027_geometry.js"
     }
   ],
   "payload": {
-    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.8/LOFIHOME_AutoCAD_payload.zip",
-    "size": 770192396,
-    "sha256": "5fee37747ad2f561cd7611dfcf1f4cb383274380e427c43fb2c813fa48306143"
+    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.9/LOFIHOME_AutoCAD_payload.zip",
+    "size": 770176841,
+    "sha256": "c88ad0f76103fea4eb45bf6b146aa5f50c12cc33817ca618d32e06c4ef82528d"
   }
 }
