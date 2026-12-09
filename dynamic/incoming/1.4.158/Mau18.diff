@@ -1,0 +1,100 @@
+--- a/tu_tre_options/dialog_1_4_80.html
++++ b/tu_tre_options/dialog_1_4_80.html
+@@ -30,3 +30,3 @@
+ .upright-dimensions--rails{grid-template-columns:minmax(72px,1fr) minmax(46px,.8fr) minmax(90px,1.3fr) minmax(46px,.8fr);gap:4px;align-items:center}
+-.upright-dimensions--side{grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:8px;align-items:center}
++.upright-dimensions--side{grid-template-columns:repeat(2,minmax(0,1fr) minmax(0,1.05fr));gap:6px;padding:6px 0;align-items:end}
+ .upright-dimensions--extension{grid-template-columns:max-content repeat(3,minmax(0,1fr));gap:5px;align-items:center}
+@@ -37,3 +37,2 @@
+ .upright-dimensions--rails select{padding-inline:2px}
+-.upright-dimensions--side label{white-space:nowrap}
+ .upright-dimensions input[type=number]{padding-inline:4px}
+@@ -41,3 +40,13 @@
+ .upright-dimensions .unit{display:none}
+-.upright-dimensions--side .unit{display:inline}
++.upright-dimensions--visibility{grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,1fr)) minmax(0,1.15fr);gap:6px;padding:6px 0 4px;align-items:end}
++.upright-dimensions--visibility:last-child{border-bottom:0}
++:is(.upright-dimensions--visibility,.upright-dimensions--side)>.field{display:flex;flex-direction:column;align-items:stretch;gap:3px}
++:is(.upright-dimensions--visibility,.upright-dimensions--side) label{font-size:min(var(--ui-font),12px);white-space:nowrap}
++:is(.upright-dimensions--visibility,.upright-dimensions--side) :is(input[type=number],select){height:28px;padding:3px 4px;font-size:min(var(--ui-font),12px)}
++:is(.upright-dimensions--visibility,.upright-dimensions--side) .number{gap:2px}
++:is(.upright-dimensions--visibility,.upright-dimensions--side) .unit{display:inline;font-size:10px}
++@media(max-width:380px){
++ :is(.upright-dimensions--visibility,.upright-dimensions--side){gap:4px}
++ :is(.upright-dimensions--visibility,.upright-dimensions--side) :is(label,input[type=number],select){font-size:min(var(--ui-font),11px);padding-inline:1px}
++}
+ @media(max-width:380px){.upright-dimensions[aria-label="Số thanh bạ"] #d3_support_rails_number{font-size:min(var(--ui-font),11px);padding-inline:2px}.upright-dimensions--rails :is(label,select,input[type=number]){font-size:min(var(--ui-font),11px)}}
+@@ -212,13 +221,13 @@
+ </style>
+-<style id="pinned-preview-style">
+-#preview{flex:none;margin:6px 8px 0}
+-@media(max-height:480px){
+- #preview{margin-top:3px}
+- footer{padding-block:4px}
+- #preview.preview-panel[data-preview-source="library"] .preview-body{padding:5px}
+- #preview[data-preview-source="library"] .preview-card{grid-template-rows:clamp(30px,calc(100vh - 329px),95px) auto;gap:2px;padding:3px}
+- #preview[data-preview-source="selected"] .preview-stage{height:48px}
+-}
+-</style>
+-<header><div><h1>Component · LOFIHOME</h1><p>0398 228 229 · 1.4.157</p></div><div class="header-actions"><button id="update-info" onclick="sketchup.updateInfo()">Cập nhật</button><button id="license-info" onclick="sketchup.licenseInfo()">Dùng thử / Key</button><button class="cnc" id="cnc" disabled title="Chọn component để tách thành từng tấm riêng">Phá khối CNC</button><button id="scale-three" disabled onclick="sketchup.scaleThree()">Kéo 6 chiều</button><button id="module-toggle" hidden>Chia module</button><button id="cabinet-door" type="button" onclick="sketchup.cabinetDoor()">Cánh tủ</button><button class="primary" id="apply" disabled>Áp dụng</button></div></header>
++<style id="pinned-preview-style">
++#preview{flex:none;margin:6px 8px 0}
++@media(max-height:480px){
++ #preview{margin-top:3px}
++ footer{padding-block:4px}
++ #preview.preview-panel[data-preview-source="library"] .preview-body{padding:5px}
++ #preview[data-preview-source="library"] .preview-card{grid-template-rows:clamp(30px,calc(100vh - 329px),95px) auto;gap:2px;padding:3px}
++ #preview[data-preview-source="selected"] .preview-stage{height:48px}
++}
++</style>
++<header><div><h1>Component · LOFIHOME</h1><p>0398 228 229 · 1.4.158</p></div><div class="header-actions"><button id="update-info" onclick="sketchup.updateInfo()">Cập nhật</button><button id="license-info" onclick="sketchup.licenseInfo()">Dùng thử / Key</button><button class="cnc" id="cnc" disabled title="Chọn component để tách thành từng tấm riêng">Phá khối CNC</button><button id="scale-three" disabled onclick="sketchup.scaleThree()">Kéo 6 chiều</button><button id="module-toggle" hidden>Chia module</button><button id="cabinet-door" type="button" onclick="sketchup.cabinetDoor()">Cánh tủ</button><button class="primary" id="apply" disabled>Áp dụng</button></div></header>
+ <div id="module-section" hidden>
+@@ -272,3 +281,3 @@
+ </div>
+-<main>
++<main>
+ <div id="kitchen-quick" hidden>
+@@ -285,3 +294,3 @@
+ </section>
+-<details id="panel-move-section" hidden><summary>Di chuyển đợt &amp; liên kết</summary><section><p class="hint" id="panel-move-selection"></p><button id="panel-move-tool" class="primary" style="width:100%" disabled>Chọn điểm và kéo bằng M</button><p class="hint">Chọn nguyên tấm, dùng M bắt điểm và đặt vị trí hoặc nhập khoảng dịch. Với ván trơn: kéo theo cả ba hướng, không chặn vì chạm tấm hoặc vượt khung tủ. Tấm bên cạnh giữ nguyên kích thước. Ctrl+Z quay lại.</p><div class="panel-position-line"><div class="field"><label id="panel-move-label" for="panel-move-mm">Khoảng dịch so với vị trí gốc</label><div class="number"><input id="panel-move-mm" type="number" step="any" value="0" disabled><span class="unit">mm</span></div></div><div class="actions"><button id="panel-move-reset" class="secondary" disabled>Về vị trí gốc</button><button id="panel-move-set" class="primary" disabled>Đặt vị trí</button></div></div></section></details>
++<details id="panel-move-section" hidden><summary>Di chuyển đợt &amp; liên kết</summary><section><p class="hint" id="panel-move-selection"></p><button id="panel-move-tool" class="primary" style="width:100%" disabled>Chọn điểm và kéo bằng M</button><p class="hint">Chọn nguyên tấm, dùng M bắt điểm và đặt vị trí hoặc nhập khoảng dịch. Với ván trơn: kéo theo cả ba hướng, không chặn vì chạm tấm hoặc vượt khung tủ. Tấm bên cạnh giữ nguyên kích thước. Ctrl+Z quay lại.</p><div class="panel-position-line"><div class="field"><label id="panel-move-label" for="panel-move-mm">Khoảng dịch so với vị trí gốc</label><div class="number"><input id="panel-move-mm" type="number" step="any" value="0" disabled><span class="unit">mm</span></div></div><div class="actions"><button id="panel-move-reset" class="secondary" disabled>Về vị trí gốc</button><button id="panel-move-set" class="primary" disabled>Đặt vị trí</button></div></div></section></details>
+ <details id="cabinet-door-panel">
+@@ -444,2 +453,15 @@
+ }
++function arrangeUprightVisibilityFields(){
++ const controls=['b3_thickness','f2_base_hide','b2_hide_panels','f5_bottom_hide'].map(key=>el(key));
++ const rows=controls.map(control=>control?.closest('#fields .field'));
++ const section=rows[0]?.parentElement;
++ if(!section || section.classList.contains('upright-dimensions--visibility') ||
++    !rows.every(row=>row?.parentElement===section))return;
++ const line=document.createElement('div');
++ line.className='upright-dimensions upright-dimensions--visibility';
++ line.setAttribute('role','group');
++ line.setAttribute('aria-label','Độ dày và ẩn hiện tấm, chân');
++ rows[0].before(line);
++ line.append(...rows);
++}
+ function arrangeUprightCabinetFields(data){
+@@ -455,2 +477,3 @@
+  arrangeExtraPanels();
++ arrangeUprightVisibilityFields();
+  // Prepend the lower row first so that the overall dimensions stay at the top.
+@@ -495,8 +518,8 @@
+  const rightSide=['lofi_upright_right_side_mode','Hồi phải','Hồi phải: tấm hoặc bạ'];
+- const sideRows=[
+-  ['Kiểu và độ lùi hồi phải', [rightSide,['lofi_upright_right_side_setback','Lùi','Lùi hồi phải (mm)']], 'upright-dimensions--side'],
+-  ['Kiểu và độ lùi hồi trái', [leftSide,['lofi_upright_left_side_setback','Lùi','Lùi hồi trái (mm)']], 'upright-dimensions--side']
++ const sideFields=[
++  leftSide,['lofi_upright_left_side_setback','Lùi','Lùi hồi trái (mm)'],
++  rightSide,['lofi_upright_right_side_setback','Lùi','Lùi hồi phải (mm)']
+  ];
+- if(sideRows.every(([,fields])=>fields.every(([key])=>keys.has(key)))){
+-  groups.unshift(...sideRows);
++ if(sideFields.every(([key])=>keys.has(key))){
++  groups.unshift(['Kiểu và độ lùi hồi trái, hồi phải',sideFields,'upright-dimensions--side']);
+  }else if(hasRailSetbacks&&[leftSide,rightSide].every(([key])=>keys.has(key))){
+@@ -520,3 +543,3 @@
+   if(layout==='upright-dimensions--side'){
+-   inputs[1].addEventListener('keydown',event=>{
++   for(const input of [inputs[1],inputs[3]])input.addEventListener('keydown',event=>{
+     if(event.key==='Enter'&&!event.isComposing&&!busy){
