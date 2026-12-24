@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "product": "LOFIHOME.AutoCAD",
-  "version": "1.0.11",
-  "notes": "Khung đa vùng thêm một hình cho mỗi lần chọn mẫu trong kho. Bấm trực tiếp từng hình để chọn và xóa riêng. Các ô chỉnh hoa văn nằm dưới kích thước khung.",
+  "version": "1.0.12",
+  "notes": "Ghim kích thước tổng ngay trên hình xem trước đa vùng. Hàn với khung bật/tắt riêng từng họa tiết; bỏ hàn tạo lỗ xuyên đúng đường bao và giữ họa tiết rời.",
   "files": [
     {
       "path": "LOFIHOME.AutoCAD.exe",
       "size": 118272,
-      "sha256": "4c425a58a9dfa34d9ae3a04c27ca36dfd8537ef754aa06b99514f3059fd0697f",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.11/files/LOFIHOME.AutoCAD.exe"
+      "sha256": "11cdbabcb0ce549ae5f1cf295c002b00864a7a4aa724b80eef6a0688de69eb57",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/LOFIHOME.AutoCAD.exe"
     },
     {
       "path": "LOFIHOME.AutoCAD.exe.config",
@@ -34,8 +34,8 @@
     {
       "path": "autocad_version.json",
       "size": 254,
-      "sha256": "4b4cbcc4457f14e8851f4b2a826b5c070ef0758e4b49bcb814a0cb1e5e6246dd",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.11/files/autocad_version.json"
+      "sha256": "9a45065dd7ad9dba8d0363abe4d8c62d5fad8dc06a1d3de57f886899ce43d5c8",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/autocad_version.json"
     },
     {
       "path": "cnc_source_198/SOURCE_NOTICE.txt",
@@ -9408,8 +9408,8 @@
     {
       "path": "html/cnc/autocad_updates.js",
       "size": 1305,
-      "sha256": "ad30e20df436fd2cdff6f6af3de0b74cd58262b1fce062b3480978455e171b18",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.11/files/html/cnc/autocad_updates.js"
+      "sha256": "85e33818fc5a8f58bad0b9f7bad956177163b21149ad95fdf792414fb00b61d2",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/autocad_updates.js"
     },
     {
       "path": "html/cnc/b91_sample_preset.js",
@@ -9462,8 +9462,8 @@
     {
       "path": "html/cnc/index.html",
       "size": 8301,
-      "sha256": "2748632d8124e78afca17851ad618866e572f5e19fd425a1ccb19fd97b39e005",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.11/files/html/cnc/index.html"
+      "sha256": "c006b2b89b7fc44bc0bfbb8ddb16adac2b7d444baa2003853dcda6838eb6d32e",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/index.html"
     },
     {
       "path": "html/cnc/insert_ring.js",
@@ -9487,8 +9487,9 @@
     },
     {
       "path": "html/cnc/panel.css",
-      "size": 5676,
-      "sha256": "0d9b5acf5d43ca68fed1b59a006922dc6fb56db0fbec53b34c74dd7d0416aa38"
+      "size": 7895,
+      "sha256": "a40bde893d5da8a77e71c5dfdc8c1f481d6ef641c091ac3d643df82422ecfcbc",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel.css"
     },
     {
       "path": "html/cnc/panel_border.js",
@@ -9498,26 +9499,27 @@
     },
     {
       "path": "html/cnc/panel_dimensions.js",
-      "size": 2936,
-      "sha256": "19a9387f7d5189505e6b223e894047feb19c4279e8011ea2ce8ad0d50eceb924"
+      "size": 6327,
+      "sha256": "0c58a3cd29f614865c626a316d4e9e747f0756d7830622c2ff96cbb7794326f3",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_dimensions.js"
     },
     {
       "path": "html/cnc/panel_geometry.js",
-      "size": 87006,
-      "sha256": "3ff25de37aea2b7aa53e5b5cbdee9016cec2e50bc63323b85d7ba5e1f3febe23",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_geometry.js"
+      "size": 92479,
+      "sha256": "d8ff8ba5850b0a3ae6dbe582829f1f1c4b61fc204245f8725c1556fd892d0afa",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_geometry.js"
     },
     {
       "path": "html/cnc/panel_region_batch.js",
-      "size": 13894,
-      "sha256": "0a9130db41537f795dfe53f31cb1285f3a28cb5c7c078dc9b87aeea8ae8ec705",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.4/files/html/cnc/panel_region_batch.js"
+      "size": 13759,
+      "sha256": "610c1d9f21f95d11db4a12eac6db30a2e7a43db16bbacd4d9f7c684b622ad8c1",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_region_batch.js"
     },
     {
       "path": "html/cnc/panel_regions.js",
-      "size": 15501,
-      "sha256": "c7437374bbd41ed04227d6ca9c86c5d69a42a39c83cec7b376324140a25cf60d",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_regions.js"
+      "size": 32955,
+      "sha256": "cccac186bd127ec4f320bf7341298b4d1bca223e42ce8bb2858b5efdc4a5a4ab",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_regions.js"
     },
     {
       "path": "html/cnc/panel_smoothing.js",
@@ -9531,19 +9533,21 @@
     },
     {
       "path": "html/cnc/panel_ui.js",
-      "size": 164461,
-      "sha256": "76ec84f01cfbc08f7add3aac24d96dfc15f8bca3c175d076c4a9ba7bb620e01a",
-      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.8/files/html/cnc/panel_ui.js"
+      "size": 194906,
+      "sha256": "a87ae0163201c9abc3e0cab14c17c2f7fc448109bc4bc3d4cae8b16ae406fcdb",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_ui.js"
     },
     {
       "path": "html/cnc/panel_viewport.css",
-      "size": 8070,
-      "sha256": "6389db04eef20911361b43862ed2590c8d1bdb0c13071430bd81d54f79a76729"
+      "size": 8692,
+      "sha256": "86d39d999a6a2fe7988c17e78d9721d014a93bebc7bd7050500953bf376b0a6b",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_viewport.css"
     },
     {
       "path": "html/cnc/panel_viewport.js",
-      "size": 7212,
-      "sha256": "ffc0e173e8c3aa658841687d6ceabe5ea8c525f0fe38c32555550afacdcfc3f8"
+      "size": 7444,
+      "sha256": "475716b87a46a5e4ba43b3e5ec801cf836cabe27e820d095bf93249e99849982",
+      "url": "https://raw.githubusercontent.com/lemanhlinh1985-cmd/lofihome-updates/main/autocad/v1.0.12/files/html/cnc/panel_viewport.js"
     },
     {
       "path": "html/cnc/source_catalog.js",
@@ -16742,8 +16746,8 @@
     }
   ],
   "payload": {
-    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.11/LOFIHOME_AutoCAD_payload.zip",
-    "size": 770216558,
-    "sha256": "1434a815eb17ffbf12f440f0ef87fdfde007b7425951ecdbf177aa80ec736480"
+    "url": "https://github.com/lemanhlinh1985-cmd/lofihome-updates/releases/download/autocad-v1.0.12/LOFIHOME_AutoCAD_payload.zip",
+    "size": 770232743,
+    "sha256": "b2f645074514010b34fa4bc774c9b2127382add8a15f303a24b1122ecd940686"
   }
 }
